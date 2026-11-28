@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-label="Gaurav Kumar — Senior Engineer, DevSecOps, Cloud Architecture and Agentic AI">
+  <defs>
+    <!-- Breathing Deep Space Aurora Background -->
+    <linearGradient id="auroraBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814">
+        <animate attributeName="stop-color" values="#050814;#0A1128;#060B19;#050814" dur="10s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="48%" stop-color="#172554">
+        <animate attributeName="stop-color" values="#172554;#1E3A8A;#1E1B4B;#172554" dur="12s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#0369A1">
+        <animate attributeName="stop-color" values="#0369A1;#0284C7;#0F766E;#0369A1" dur="10s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Radial Ambient Glows -->
+    <radialGradient id="hudGlowL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hudGlowR" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Radar Sweep Wedge Gradient -->
+    <linearGradient id="radarWedge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Holographic Title Sheen -->
+    <linearGradient id="titleSheen" x1="-100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="38%" stop-color="#F8FAFC" />
+      <stop offset="48%" stop-color="#38BDF8" />
+      <stop offset="52%" stop-color="#A78BFA" />
+      <stop offset="58%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+      <animate attributeName="x1" values="-120%;220%" dur="4.8s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="-20%;320%" dur="4.8s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Sweeping Scanner Beam -->
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="52%" stop-color="#BAE6FD" stop-opacity="0.35" />
+      <stop offset="54%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Glowing Wave Edge -->
+    <linearGradient id="waveEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="65%" stop-color="#A78BFA" stop-opacity="1" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.3" />
+    </linearGradient>
+
+    <!-- Neon Underline Gradient -->
+    <linearGradient id="lineGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Subtle Cyber Blueprint Grid -->
+    <pattern id="techGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#38BDF8" stroke-width="0.55" stroke-opacity="0.11" />
+      <circle cx="0" cy="0" r="0.9" fill="#38BDF8" fill-opacity="0.22" />
+    </pattern>
+
+    <!-- Soft Neon Bloom Filter -->
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1200" height="300" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Wave Layer 3 (Deepest Parallax) -->
+    <path d="M 0 256 Q 150 284 300 256 T 600 256 T 900 256 T 1200 256 T 1500 256 T 1800 256 T 2100 256 T 2400 256 L 2400 0 L 0 0 Z"
+          fill="#4F46E5" fill-opacity="0.22">
+      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="14s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Wave Layer 2 (Mid Parallax) -->
+    <path d="M 0 248 Q 150 220 300 248 T 600 248 T 900 248 T 1200 248 T 1500 248 T 1800 248 T 2100 248 T 2400 248 L 2400 0 L 0 0 Z"
+          fill="#0284C7" fill-opacity="0.35">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="9.5s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Wave Layer 1 (Primary Aurora Body) -->
+    <path d="M 0 236 Q 150 206 300 236 T 600 236 T 900 236 T 1200 236 T 1500 236 T 1800 236 T 2100 236 T 2400 236 L 2400 0 L 0 0 Z"
+          fill="url(#auroraBg)">
+      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="7s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Animated Tech Grid Inside Primary Body -->
+    <path d="M 0 236 Q 150 206 300 236 T 600 236 T 900 236 T 1200 236 T 1500 236 T 1800 236 T 2100 236 T 2400 236 L 2400 0 L 0 0 Z"
+          fill="url(#techGrid)">
+      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="7s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Glowing Animated Wave Crest -->
+    <path d="M 0 236 Q 150 206 300 236 T 600 236 T 900 236 T 1200 236 T 1500 236 T 1800 236 T 2100 236 T 2400 236"
+          fill="none" stroke="url(#waveEdge)" stroke-width="2.5" filter="url(#neonGlow)">
+      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="7s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Sweeping Scanner Beam Across Banner -->
+    <rect x="-180" y="0" width="180" height="260" fill="url(#scanBeam)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="1560 0" dur="6s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- LEFT HOLOGRAPHIC SECURITY & RADAR HUD (cx=145, cy=125) -->
+    <circle cx="145" cy="125" r="95" fill="url(#hudGlowL)" />
+    <g>
+      <circle cx="145" cy="125" r="76" fill="none" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.28" stroke-dasharray="10 6 3 6">
+        <animateTransform attributeName="transform" type="rotate" from="0 145 125" to="360 145 125" dur="22s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="145" cy="125" r="58" fill="none" stroke="#10B981" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="22 10">
+        <animateTransform attributeName="transform" type="rotate" from="360 145 125" to="0 145 125" dur="14s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="145" cy="125" r="38" fill="none" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.5" stroke-dasharray="4 4">
+        <animateTransform attributeName="transform" type="rotate" from="0 145 125" to="360 145 125" dur="9s" repeatCount="indefinite" />
+      </circle>
+      <!-- Rotating Radar Sweep Wedge -->
+      <path d="M 145 125 L 145 49 A 76 76 0 0 1 211 87 Z" fill="url(#radarWedge)">
+        <animateTransform attributeName="transform" type="rotate" from="0 145 125" to="360 145 125" dur="4.5s" repeatCount="indefinite" />
+      </path>
+      <!-- Core Pulse -->
+      <circle cx="145" cy="125" r="7" fill="#38BDF8" filter="url(#neonGlow)">
+        <animate attributeName="r" values="5.5;8.5;5.5" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="145" cy="125" r="14" fill="none" stroke="#38BDF8" stroke-width="1.2">
+        <animate attributeName="r" values="8;28" dur="2.2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.85;0" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="145" y="168" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="8.5" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">SECOPS CORE</text>
+    </g>
+
+    <!-- RIGHT HOLOGRAPHIC AI & CLOUD MESH HUD (cx=1055, cy=125) -->
+    <circle cx="1055" cy="125" r="95" fill="url(#hudGlowR)" />
+    <g>
+      <circle cx="1055" cy="125" r="76" fill="none" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="14 6 4 6">
+        <animateTransform attributeName="transform" type="rotate" from="360 1055 125" to="0 1055 125" dur="20s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1055" cy="125" r="56" fill="none" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.45" stroke-dasharray="18 8">
+        <animateTransform attributeName="transform" type="rotate" from="0 1055 125" to="360 1055 125" dur="12s" repeatCount="indefinite" />
+      </circle>
+      <!-- Orbiting Satellite Nodes -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 1055 125" to="360 1055 125" dur="8s" repeatCount="indefinite" />
+        <circle cx="1055" cy="49" r="4" fill="#38BDF8" filter="url(#neonGlow)" />
+        <circle cx="1121" cy="163" r="3.5" fill="#10B981" filter="url(#neonGlow)" />
+        <circle cx="989" cy="163" r="3.5" fill="#A78BFA" filter="url(#neonGlow)" />
+      </g>
+      <!-- Inner Hexagon -->
+      <polygon points="1055,95 1081,110 1081,140 1055,155 1029,140 1029,110" fill="#0F172A" fill-opacity="0.6" stroke="#A78BFA" stroke-width="1.4">
+        <animateTransform attributeName="transform" type="rotate" from="360 1055 125" to="0 1055 125" dur="16s" repeatCount="indefinite" />
+      </polygon>
+      <circle cx="1055" cy="125" r="6.5" fill="#A78BFA" filter="url(#neonGlow)">
+        <animate attributeName="r" values="5;8;5" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="1055" y="168" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="8.5" font-weight="700" fill="#C4B5FD" letter-spacing="1.2">AGENTIC AI</text>
+    </g>
+
+    <!-- ANIMATED NEURAL & CIRCUIT HIGHWAYS -->
+    <path d="M 221 95 L 270 95 L 295 72 L 350 72" fill="none" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.28" />
+    <path d="M 221 125 L 285 125 L 308 148 L 348 148" fill="none" stroke="#10B981" stroke-width="1" stroke-opacity="0.28" />
+    <path d="M 205 162 L 260 162 L 285 186 L 340 186" fill="none" stroke="#818CF8" stroke-width="1" stroke-opacity="0.25" />
+
+    <path d="M 979 95 L 930 95 L 905 72 L 850 72" fill="none" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.28" />
+    <path d="M 979 125 L 915 125 L 892 148 L 852 148" fill="none" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.28" />
+    <path d="M 995 162 L 940 162 L 915 186 L 860 186" fill="none" stroke="#10B981" stroke-width="1" stroke-opacity="0.25" />
+
+    <!-- High-Speed Glowing Data Packets -->
+    <circle r="3.2" fill="#38BDF8" filter="url(#neonGlow)">
+      <animateMotion path="M 221 95 L 270 95 L 295 72 L 350 72" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <circle r="2.8" fill="#10B981" filter="url(#neonGlow)">
+      <animateMotion path="M 221 125 L 285 125 L 308 148 L 348 148" dur="2.7s" begin="0.7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.7s" begin="0.7s" repeatCount="indefinite" />
+    </circle>
+    <circle r="2.6" fill="#818CF8" filter="url(#neonGlow)">
+      <animateMotion path="M 205 162 L 260 162 L 285 186 L 340 186" dur="3.1s" begin="1.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.1s" begin="1.2s" repeatCount="indefinite" />
+    </circle>
+
+    <circle r="3.2" fill="#A78BFA" filter="url(#neonGlow)">
+      <animateMotion path="M 979 95 L 930 95 L 905 72 L 850 72" dur="2.4s" begin="0.3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.3s" repeatCount="indefinite" />
+    </circle>
+    <circle r="2.8" fill="#38BDF8" filter="url(#neonGlow)">
+      <animateMotion path="M 979 125 L 915 125 L 892 148 L 852 148" dur="2.6s" begin="1s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" begin="1s" repeatCount="indefinite" />
+    </circle>
+    <circle r="2.6" fill="#10B981" filter="url(#neonGlow)">
+      <animateMotion path="M 995 162 L 940 162 L 915 186 L 860 186" dur="3s" begin="1.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="1.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Live Telemetry Equalizer Bars (Left & Right Bottom) -->
+    <g fill="#38BDF8" fill-opacity="0.55">
+      <rect x="260" y="198" width="4" height="10" rx="2">
+        <animate attributeName="height" values="6;18;8;14;6" dur="1.6s" repeatCount="indefinite" />
+        <animate attributeName="y" values="204;192;202;196;204" dur="1.6s" repeatCount="indefinite" />
+      </rect>
+      <rect x="268" y="194" width="4" height="14" rx="2">
+        <animate attributeName="height" values="14;6;20;9;14" dur="1.9s" repeatCount="indefinite" />
+        <animate attributeName="y" values="196;204;190;201;196" dur="1.9s" repeatCount="indefinite" />
+      </rect>
+      <rect x="276" y="196" width="4" height="12" rx="2">
+        <animate attributeName="height" values="8;19;6;15;8" dur="1.4s" repeatCount="indefinite" />
+        <animate attributeName="y" values="202;191;204;195;202" dur="1.4s" repeatCount="indefinite" />
+      </rect>
+      <rect x="284" y="200" width="4" height="8" rx="2">
+        <animate attributeName="height" values="12;5;16;7;12" dur="2.1s" repeatCount="indefinite" />
+        <animate attributeName="y" values="198;205;194;203;198" dur="2.1s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <g fill="#A78BFA" fill-opacity="0.55">
+      <rect x="912" y="198" width="4" height="10" rx="2">
+        <animate attributeName="height" values="8;18;6;14;8" dur="1.7s" repeatCount="indefinite" />
+        <animate attributeName="y" values="202;192;204;196;202" dur="1.7s" repeatCount="indefinite" />
+      </rect>
+      <rect x="920" y="194" width="4" height="14" rx="2">
+        <animate attributeName="height" values="15;6;19;8;15" dur="1.5s" repeatCount="indefinite" />
+        <animate attributeName="y" values="195;204;191;202;195" dur="1.5s" repeatCount="indefinite" />
+      </rect>
+      <rect x="928" y="196" width="4" height="12" rx="2">
+        <animate attributeName="height" values="6;17;9;13;6" dur="2s" repeatCount="indefinite" />
+        <animate attributeName="y" values="204;193;201;197;204" dur="2s" repeatCount="indefinite" />
+      </rect>
+      <rect x="936" y="200" width="4" height="8" rx="2">
+        <animate attributeName="height" values="11;5;16;8;11" dur="1.8s" repeatCount="indefinite" />
+        <animate attributeName="y" values="199;205;194;202;199" dur="1.8s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- CENTER HERO CONTENT -->
+    <!-- Live Status Pill with Sonar Ripple -->
+    <rect x="362" y="24" width="476" height="28" rx="14" fill="#070B14" fill-opacity="0.78" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="384" cy="38" r="4" fill="#10B981" filter="url(#neonGlow)" />
+    <circle cx="384" cy="38" r="4" fill="none" stroke="#10B981" stroke-width="1.2">
+      <animate attributeName="r" values="4;12" dur="1.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="608" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#E2E8F0" letter-spacing="1.4">
+      SENIOR ENGINEER  •  DEVSECOPS  •  AGENTIC AI
+    </text>
+
+    <!-- Breathing Glow Backdrop Behind Name -->
+    <text x="600" y="116" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="900" fill="#38BDF8" fill-opacity="0.22" filter="url(#neonGlow)" letter-spacing="-0.8">
+      Gaurav Kumar
+      <animate attributeName="fill-opacity" values="0.14;0.38;0.14" dur="3.6s" repeatCount="indefinite" />
+    </text>
+
+    <!-- Holographic Shimmer Main Title -->
+    <text x="600" y="116" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="900" fill="url(#titleSheen)" letter-spacing="-0.8">
+      Gaurav Kumar
+    </text>
+
+    <!-- Animated Laser Underline -->
+    <rect x="440" y="128" width="320" height="2.2" rx="1.1" fill="url(#lineGlow)">
+      <animate attributeName="width" values="180;380;180" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="x" values="510;410;510" dur="4s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Role Subtitle -->
+    <text x="600" y="156" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#BAE6FD" letter-spacing="0.3">
+      Senior Engineer — DevSecOps &amp; Cloud Architecture  |  AI &amp; Platform Engineering  |  12+ Yrs IT
+    </text>
+
+    <!-- Sequential Glowing Tech Pills -->
+    <g font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700">
+      <rect x="336" y="176" width="122" height="24" rx="12" fill="#090D16" fill-opacity="0.78" stroke="#38BDF8" stroke-opacity="0.4">
+        <animate attributeName="stroke-opacity" values="0.3;0.95;0.3" dur="4s" begin="0s" repeatCount="indefinite" />
+      </rect>
+      <text x="397" y="191.5" text-anchor="middle" fill="#E2E8F0">ZERO-TRUST CAF</text>
+
+      <rect x="468" y="176" width="128" height="24" rx="12" fill="#090D16" fill-opacity="0.78" stroke="#10B981" stroke-opacity="0.4">
+        <animate attributeName="stroke-opacity" values="0.3;0.95;0.3" dur="4s" begin="1s" repeatCount="indefinite" />
+      </rect>
+      <text x="532" y="191.5" text-anchor="middle" fill="#E2E8F0">100+ MIGRATIONS</text>
+
+      <rect x="606" y="176" width="124" height="24" rx="12" fill="#090D16" fill-opacity="0.78" stroke="#38BDF8" stroke-opacity="0.4">
+        <animate attributeName="stroke-opacity" values="0.3;0.95;0.3" dur="4s" begin="2s" repeatCount="indefinite" />
+      </rect>
+      <text x="668" y="191.5" text-anchor="middle" fill="#E2E8F0">IAC &amp; FINOPS</text>
+
+      <rect x="740" y="176" width="126" height="24" rx="12" fill="#090D16" fill-opacity="0.78" stroke="#A78BFA" stroke-opacity="0.4">
+        <animate attributeName="stroke-opacity" values="0.3;0.95;0.3" dur="4s" begin="3s" repeatCount="indefinite" />
+      </rect>
+      <text x="803" y="191.5" text-anchor="middle" fill="#DDD6FE">MCP • RAG • AGENTS</text>
+    </g>
+  </g>
+</svg>
